@@ -1,0 +1,14 @@
+# SQL Server files
+*.mdf
+*.ldf
+*.bak
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE / Editor files
+.vs/
+.idea/
+*.suo
+*.user
